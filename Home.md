@@ -1,6 +1,6 @@
 Welcome to the helloworld wiki!
 
-******MAKE OWN FUNCTION******
+****MAKE OWN FUNCTION
 
 CHANGE DATE FORMAT
 

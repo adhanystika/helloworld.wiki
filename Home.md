@@ -3,6 +3,7 @@ Welcome to the helloworld wiki!
 **MAKE OWN FUNCTION**
 
 
+
 _CHANGE DATE FORMAT_
 
 I have a table with a column named 'stay_date' which is contain date with format that i want change from dd-mm-yyyy format to yyyy-mm-dd format.
@@ -25,7 +26,8 @@ yyyy-mm-dd  format
 
 
 
-COMPARE TWO COLUMNS CONTAINED IN A TABLE
+
+_COMPARE TWO COLUMNS CONTAINED IN A TABLE_
 
 I have table contain two columns named  pegipegi_price and traveloka_price 
 > data= read_csv(D:/2015-07-30_desktop.csv)
@@ -51,7 +53,9 @@ note: axis = 1 is use to separate columns from table because apply() need to tak
 
 
 
-RENAME COLUMNS
+
+
+_RENAME COLUMNS_
 
 I have data contained columns named 'Price' 'Hotel' 'Room type'. I want to change it with name 'Room Price', 'Four Season Hotel', and  Room Hotel Type'. So all i need is type this.
 
@@ -62,7 +66,9 @@ I have data contained columns named 'Price' 'Hotel' 'Room type'. I want to chang
 DONE. The specific columns have changed
 
 
-DISPLAY ONLY SPECIFIC COLUMN
+
+
+_DISPLAY ONLY SPECIFIC COLUMN_
 
 I have a table with 25 columns.
 > data= pd.read_csv('D:/2015-07-30_desktop.csv')

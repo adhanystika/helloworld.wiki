@@ -1,6 +1,7 @@
 Welcome to the helloworld wiki!
 
-**MAKE OWN FUNCTION**
+****MAKE OWN FUNCTION****
+
 
 CHANGE DATE FORMAT
 
@@ -21,6 +22,7 @@ apply the 'update' function to the specfic stay_date column:
 
 DONE. the whole row in 'stay_date' columns had been updated with 
 yyyy-mm-dd  format
+
 
 
 COMPARE TWO COLUMNS CONTAINED IN A TABLE

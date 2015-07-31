@@ -1,9 +1,9 @@
 Welcome to the helloworld wiki!
 
-****MAKE OWN FUNCTION****
+**MAKE OWN FUNCTION**
 
 
-CHANGE DATE FORMAT
+_CHANGE DATE FORMAT_
 
 I have a table with a column named 'stay_date' which is contain date with format that i want change from dd-mm-yyyy format to yyyy-mm-dd format.
 
